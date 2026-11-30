@@ -1,2 +1,0 @@
-# BUY-NEW-CLOTHES
-Thanks
